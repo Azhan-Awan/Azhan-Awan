@@ -1,8 +1,10 @@
 # Hi, I'm Azhan Awan
 
-**Computer Science enthusiast | Technology learner | Aspiring developer**
+**Computer Science learner | Aspiring developer | Technology enthusiast**
 
-🌐 **Portfolio website:** [View my portfolio](./index.html)
+🌐 **Portfolio website:** [View my portfolio](./index.html)  
+📌 **Project board:** [Azhan Awan – Development Portfolio](https://github.com/users/Azhan-Awan/projects)  
+🗂️ **Progress tracker:** [View project tracker](./PROJECT-TRACKER.md)
 
 I’m building my foundation in computer science through hands-on learning and small, practical projects. My interests include cybersecurity fundamentals, computer networks, data management, and software development.
 
@@ -25,21 +27,24 @@ I’m building my foundation in computer science through hands-on learning and s
 | Productivity | Microsoft Word, Excel, and PowerPoint |
 | Developer tools | Git, GitHub, and Python fundamentals |
 
-## Projects
+## Featured Learning Projects
 
-These are learning projects with example code and documentation:
+These are practice projects with source code and documentation in this repository:
 
-- [Python Basics](./Python-Basics/) — beginner Python examples covering functions, lists, loops, and basic calculations.
-- [Network Learning Lab](./Network-Learning-Lab/) — reference notes for networking fundamentals.
-- [Data Management Toolkit](./Data-Management-Toolkit/) — a small CSV data-handling example.
-- [Student Records Analyzer](./Student-Records-Analyzer/) — a Python CSV project with input validation, summary calculations, and unit tests.
-- [CSV Data Quality Checker](./CSV-Data-Quality-Checker/) — checks CSV files for missing values, duplicate IDs, and basic email-format issues.
+- [Student Records Analyzer](./Student-Records-Analyzer/) — reads student records from CSV, validates input, calculates summaries, and includes unit tests.
+- [CSV Data Quality Checker](./CSV-Data-Quality-Checker/) — checks CSV data for missing values, duplicate IDs, and basic email-format issues.
 - [IT Helpdesk Ticket Tracker](./IT-Helpdesk-Ticket-Tracker/) — a CSV-backed command-line tool for creating, listing, and closing support tickets.
+- [Data Management Toolkit](./Data-Management-Toolkit/) — a small Python example for working with structured data.
+- [Python Basics](./Python-Basics/) — beginner Python examples covering core programming concepts.
+- [Network Learning Lab](./Network-Learning-Lab/) — notes and examples for networking fundamentals.
+
+**See all progress and next steps:** [Project Tracker](./PROJECT-TRACKER.md).
 
 ## Current Focus
 
 - Strengthening programming and problem-solving fundamentals
-- Learning Git workflows and writing clear project documentation
+- Running and testing each project independently
+- Learning Git workflows and writing clear documentation
 - Building beginner-friendly projects in computer science
 - Developing a responsible approach to cybersecurity
 
