@@ -55,8 +55,10 @@ My GitHub is a learning portfolio: projects are documented as practice work, and
 - Automated checks are configured with [GitHub Actions](./.github/workflows/python-checks.yml).
 - Unit tests are included in the learning projects where implemented.
 - Project instructions and progress are tracked in [PROJECT-TRACKER.md](./PROJECT-TRACKER.md).
-- Contribution expectations are in [CONTRIBUTING.md](./CONTRIBUTING.md).
+- Contribution expectations are in [CONTRIBUTING.md](./CONTRIBUTING.md), with community standards in [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md).
 - Security reporting guidance is in [SECURITY.md](./SECURITY.md).
+- The [project quality checklist](./docs/PROJECT-QUALITY.md) and [learning roadmap](./docs/LEARNING-ROADMAP.md) define the next improvement steps.
+- A root [.gitignore](./.gitignore) excludes common Python caches, local environments, and local secret files.
 
 The workflow compiles each project folder and runs its `unittest` tests on pushes and pull requests. Check the live [Actions results](https://github.com/Azhan-Awan/Azhan-Awan/actions) for the latest pass/fail status.
 
