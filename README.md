@@ -16,16 +16,20 @@ I’m building my foundation in computer science through hands-on learning and s
 
 | Area | Focus |
 | --- | --- |
-| Computing | Computer fundamentals, operating systems |
+| Computing | Computer fundamentals and operating systems |
 | Networking | Network concepts and analysis fundamentals |
 | Cybersecurity | Security awareness and defensive fundamentals |
 | Data | Data organization and management |
 | Productivity | Microsoft Word, Excel, and PowerPoint |
-| Developer tools | Git and GitHub fundamentals |
+| Developer tools | Git, GitHub, and Python fundamentals |
 
 ## Projects
 
-I’m building practical projects as I learn. This section will highlight completed work with clear documentation, setup instructions, and examples.
+These are learning projects with example code and documentation:
+
+- [Python Basics](./Python-Basics/) — beginner Python examples covering functions, lists, loops, and basic calculations.
+- [Network Learning Lab](./Network-Learning-Lab/) — reference notes for networking fundamentals.
+- [Data Management Toolkit](./Data-Management-Toolkit/) — a small CSV data-handling example.
 
 ## Current Focus
 
