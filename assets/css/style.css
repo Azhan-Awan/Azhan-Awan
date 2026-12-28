@@ -32,3 +32,37 @@ a{color:inherit;text-decoration:none}button,a{ -webkit-tap-highlight-color:trans
 .dialog-command-grid code{display:block;white-space:pre-wrap;overflow-wrap:anywhere;color:#dce8fb;font: .78rem/1.7 "DM Mono",monospace}
 .dialog-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 @media(max-width:560px){.dialog-command-grid{grid-template-columns:1fr}.dialog-actions{flex-direction:column}.dialog-actions .button{width:100%}}
+
+/* Clean, consistent project action buttons */
+button.project-detail-trigger,
+.project-card button.project-link {
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 19px 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--cyan);
+  font: inherit;
+  font-size: .83rem;
+  font-weight: 750;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+}
+button.project-detail-trigger:hover,
+.project-card button.project-link:hover {
+  background: transparent !important;
+  color: #9af5ee;
+}
+button.project-detail-trigger:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 5px;
+  border-radius: 3px;
+}
+.project-dialog[open] { display: block; }
