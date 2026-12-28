@@ -2,6 +2,8 @@
 
 **Computer Science enthusiast | Technology learner | Aspiring developer**
 
+🌐 **Portfolio website:** [View my portfolio](./index.html)
+
 I’m building my foundation in computer science through hands-on learning and small, practical projects. My interests include cybersecurity fundamentals, computer networks, data management, and software development.
 
 ## About
