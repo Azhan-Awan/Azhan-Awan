@@ -30,6 +30,7 @@ These are learning projects with example code and documentation:
 - [Python Basics](./Python-Basics/) — beginner Python examples covering functions, lists, loops, and basic calculations.
 - [Network Learning Lab](./Network-Learning-Lab/) — reference notes for networking fundamentals.
 - [Data Management Toolkit](./Data-Management-Toolkit/) — a small CSV data-handling example.
+- [Student Records Analyzer](./Student-Records-Analyzer/) — a Python CSV project with input validation, summary calculations, and unit tests.
 
 ## Current Focus
 
