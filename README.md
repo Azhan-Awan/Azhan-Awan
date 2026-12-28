@@ -1,57 +1,82 @@
-# Hi, I'm Azhan Awan
+<div align="center">
 
-**Computer Science learner | Aspiring developer | Technology enthusiast**
+# Azhan Awan
 
-🌐 **Portfolio website:** [View my portfolio](./index.html)  
-📌 **Project board:** [Azhan Awan – Development Portfolio](https://github.com/users/Azhan-Awan/projects)  
-🗂️ **Progress tracker:** [View project tracker](./PROJECT-TRACKER.md)
+### Computer Science Learner · Python · Data Handling · Networking Fundamentals
 
-I’m building my foundation in computer science through hands-on learning and small, practical projects. My interests include cybersecurity fundamentals, computer networks, data management, and software development.
+Building practical foundations through small, documented projects, careful testing, and consistent learning.
 
-## About
+[![Python checks](https://github.com/Azhan-Awan/Azhan-Awan/actions/workflows/python-checks.yml/badge.svg)](https://github.com/Azhan-Awan/Azhan-Awan/actions/workflows/python-checks.yml)
+[![Profile](https://img.shields.io/badge/GitHub-Azhan--Awan-181717?logo=github)](https://github.com/Azhan-Awan)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563eb)](https://azhan-awan.github.io/Azhan-Awan/)
 
-- 🎓 Pre-Engineering student exploring Computer Science
-- 🔐 Learning cybersecurity concepts with a defensive, responsible focus
-- 🌐 Exploring computer networking and network fundamentals
-- 📊 Interested in organizing, processing, and understanding data
-- 🛠️ Practising Git, GitHub, and Microsoft Office
-
-## Skills & Learning
-
-| Area | Focus |
-| --- | --- |
-| Computing | Computer fundamentals and operating systems |
-| Networking | Network concepts and analysis fundamentals |
-| Cybersecurity | Security awareness and defensive fundamentals |
-| Data | Data organization and management |
-| Productivity | Microsoft Word, Excel, and PowerPoint |
-| Developer tools | Git, GitHub, and Python fundamentals |
-
-## Featured Learning Projects
-
-These are practice projects with source code and documentation in this repository:
-
-- [Student Records Analyzer](./Student-Records-Analyzer/) — reads student records from CSV, validates input, calculates summaries, and includes unit tests.
-- [CSV Data Quality Checker](./CSV-Data-Quality-Checker/) — checks CSV data for missing values, duplicate IDs, and basic email-format issues.
-- [IT Helpdesk Ticket Tracker](./IT-Helpdesk-Ticket-Tracker/) — a CSV-backed command-line tool for creating, listing, and closing support tickets.
-- [Data Management Toolkit](./Data-Management-Toolkit/) — a small Python example for working with structured data.
-- [Python Basics](./Python-Basics/) — beginner Python examples covering core programming concepts.
-- [Network Learning Lab](./Network-Learning-Lab/) — notes and examples for networking fundamentals.
-
-**See all progress and next steps:** [Project Tracker](./PROJECT-TRACKER.md).
-
-## Current Focus
-
-- Strengthening programming and problem-solving fundamentals
-- Running and testing each project independently
-- Learning Git workflows and writing clear documentation
-- Building beginner-friendly projects in computer science
-- Developing a responsible approach to cybersecurity
-
-## Connect
-
-- **GitHub:** [@Azhan-Awan](https://github.com/Azhan-Awan)
+</div>
 
 ---
 
-*Learning consistently. Building practically. Improving one project at a time.*
+## About
+
+I am a Pre-Engineering student developing my skills in computer science through hands-on practice. I am particularly interested in Python programming, data organization, computer networking, and responsible cybersecurity fundamentals.
+
+My GitHub is a learning portfolio: projects are documented as practice work, and I aim to improve them through testing, clear examples, and incremental changes.
+
+- **Currently learning:** Python fundamentals, testing, Git, and networking concepts
+- **Interested in:** Data workflows, IT support concepts, and defensive cybersecurity
+- **Working style:** Small projects, readable documentation, and honest progress tracking
+
+## Featured projects
+
+| Project | What it demonstrates | Technologies |
+| --- | --- | --- |
+| [Student Records Analyzer](./Student-Records-Analyzer/) | CSV input, validation, summary calculations, unit tests | Python, CSV, unittest |
+| [CSV Data Quality Checker](./CSV-Data-Quality-Checker/) | Detecting blank fields, duplicate IDs, and basic email-format issues | Python, CSV, unittest |
+| [IT Helpdesk Ticket Tracker](./IT-Helpdesk-Ticket-Tracker/) | Creating, listing, and closing sample support tickets | Python, CSV |
+| [Data Management Toolkit](./Data-Management-Toolkit/) | Reading and summarizing structured CSV records | Python, CSV |
+| [Python Basics](./Python-Basics/) | Functions, lists, loops, and simple calculations | Python |
+| [Network Learning Lab](./Network-Learning-Lab/) | Reference notes for common networking terminology | Python, networking concepts |
+
+**More detail:** [Project tracker](./PROJECT-TRACKER.md) · [Portfolio website](https://azhan-awan.github.io/Azhan-Awan/)
+
+## Skills I am developing
+
+| Area | Current focus |
+| --- | --- |
+| Python | Functions, lists, file handling, CSV, basic validation |
+| Testing | Python standard-library `unittest`, test cases, repeatable checks |
+| Data handling | CSV reading/writing, structured records, data-quality checks |
+| Networking | IP addressing, DNS, routers, switches, HTTPS concepts |
+| Cybersecurity | Security awareness and defensive fundamentals |
+| Tools | Git, GitHub, GitHub Actions, Microsoft Office |
+
+> Skill levels are intentionally not presented as expert claims. The repositories show the current practice and evidence.
+
+## Quality and workflow
+
+- Automated checks are configured with [GitHub Actions](./.github/workflows/python-checks.yml).
+- Unit tests are included in the learning projects where implemented.
+- Project instructions and progress are tracked in [PROJECT-TRACKER.md](./PROJECT-TRACKER.md).
+- Contribution expectations are in [CONTRIBUTING.md](./CONTRIBUTING.md).
+- Security reporting guidance is in [SECURITY.md](./SECURITY.md).
+
+The workflow compiles each project folder and runs its `unittest` tests on pushes and pull requests. Check the live [Actions results](https://github.com/Azhan-Awan/Azhan-Awan/actions) for the latest pass/fail status.
+
+## Current priorities
+
+1. Run every project locally and verify its documented behavior.
+2. Improve input validation and edge-case handling.
+3. Add clear sample inputs and outputs to project documentation.
+4. Keep the portfolio website synchronized with the repository.
+5. Build and document one more substantial project from a real, well-defined problem.
+
+## Connect
+
+- GitHub: [@Azhan-Awan](https://github.com/Azhan-Awan)
+- Portfolio: [azhan-awan.github.io/Azhan-Awan](https://azhan-awan.github.io/Azhan-Awan/)
+
+---
+
+<div align="center">
+
+*Learn deliberately. Build clearly. Improve continuously.*
+
+</div>
