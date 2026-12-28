@@ -15,10 +15,14 @@ This tracker links each learning project to its source folder and records practi
 | CSV Data Quality Checker | [Open folder](./CSV-Data-Quality-Checker/) | Learning | Test valid and invalid CSV examples; document findings |
 | IT Helpdesk Ticket Tracker | [Open folder](./IT-Helpdesk-Ticket-Tracker/) | Learning | Create, list, and close sample tickets; verify saved data |
 
+## Automated checks added
+
+Unit tests now cover the Python Basics, Network Learning Lab, and Data Management Toolkit examples. A GitHub Actions workflow at `.github/workflows/python-checks.yml` compiles all six project folders and runs each folder's standard-library unit tests on pushes and pull requests. The first workflow run still needs to complete successfully before the projects can be marked as verified.
+
 ## Planned portfolio tasks
 
 - [ ] Publish Portfolio Website — enable and verify GitHub Pages, then add the live URL here.
-- [ ] Test All Python Projects — run each project using its README instructions and record the results.
+- [ ] Test All Python Projects — review the first GitHub Actions run, fix any failures, then run each project using its README instructions and record the results.
 
 ## Definition of done
 
