@@ -1,39 +1,52 @@
 # Portfolio Project Tracker
 
-This tracker links each learning project to its source folder and records practical next steps. Progress should be changed only after the work has actually been completed and checked.
+A practical checklist for improving this learning portfolio. A project is not marked complete until its behavior, tests, and documentation have been checked.
 
-**Project board:** [Azhan Awan – Development Portfolio](https://github.com/users/Azhan-Awan/projects)
+**GitHub Project board:** [Azhan Awan – Development Portfolio](https://github.com/users/Azhan-Awan/projects)  
+**Automated checks:** [GitHub Actions](https://github.com/Azhan-Awan/Azhan-Awan/actions)
 
-## Current learning projects
+## Project overview
 
-| Project | Source | Current stage | Next review |
+| Project | Source | Evidence to review | Next improvement |
 | --- | --- | --- | --- |
-| Python Basics | [Open folder](./Python-Basics/) | Learning | Run the examples and add one original exercise |
-| Network Learning Lab | [Open folder](./Network-Learning-Lab/) | Learning | Review the notes and verify the example output |
-| Data Management Toolkit | [Open folder](./Data-Management-Toolkit/) | Learning | Test the sample data workflow and document edge cases |
-| Student Records Analyzer | [Open folder](./Student-Records-Analyzer/) | Learning | Run the program and unit tests; document sample output |
-| CSV Data Quality Checker | [Open folder](./CSV-Data-Quality-Checker/) | Learning | Test valid and invalid CSV examples; document findings |
-| IT Helpdesk Ticket Tracker | [Open folder](./IT-Helpdesk-Ticket-Tracker/) | Learning | Create, list, and close sample tickets; verify saved data |
+| Python Basics | [Folder](./Python-Basics/) | Example functions and unit tests | Add examples for dictionaries and file handling |
+| Network Learning Lab | [Folder](./Network-Learning-Lab/) | Networking term reference and tests | Add carefully sourced subnetting and troubleshooting notes |
+| Data Management Toolkit | [Folder](./Data-Management-Toolkit/) | CSV sample creation, reading, and tests | Report skipped rows and malformed input clearly |
+| Student Records Analyzer | [Folder](./Student-Records-Analyzer/) | CSV validation, summary calculations, tests | Add clearer type hints and edge-case coverage |
+| CSV Data Quality Checker | [Folder](./CSV-Data-Quality-Checker/) | Blank fields, duplicate IDs, email checks | Add configurable required columns and a summary report |
+| IT Helpdesk Ticket Tracker | [Folder](./IT-Helpdesk-Ticket-Tracker/) | Add, list, and close ticket operations | Validate malformed ticket files and duplicate IDs |
 
-## Automated checks added
+## Verification status
 
-Unit tests now cover the Python Basics, Network Learning Lab, and Data Management Toolkit examples. A GitHub Actions workflow at `.github/workflows/python-checks.yml` compiles all six project folders and runs each folder's standard-library unit tests on pushes and pull requests. The first workflow run still needs to complete successfully before the projects can be marked as verified.
+The GitHub Actions workflow is configured to compile each of the six project folders and run its standard-library unit tests on pushes and pull requests.
 
-## Planned portfolio tasks
+- [x] Workflow is present in `.github/workflows/python-checks.yml`.
+- [x] A recent workflow run completed successfully: [open run history](https://github.com/Azhan-Awan/Azhan-Awan/actions).
+- [ ] Run each project manually using its README instructions.
+- [ ] Review edge cases and record actual sample output.
+- [ ] Confirm the public portfolio website is deployed and working.
 
-- [ ] Publish Portfolio Website — enable and verify GitHub Pages, then add the live URL here.
-- [ ] Test All Python Projects — review the first GitHub Actions run, fix any failures, then run each project using its README instructions and record the results.
+A successful CI run means the automated checks passed for that commit. It does not replace manual review or prove that every real-world use case is covered.
 
 ## Definition of done
 
-A project can be moved to **Done** on the board only when:
+Move a project to **Done** on the board only when:
 
-1. The instructions in its README have been followed successfully.
-2. The main features have been tested with sample input.
-3. Any included tests pass.
-4. The README explains what the project does and how to run it.
-5. The repository contains no passwords, API keys, or private data.
+1. Its README has accurate setup and run instructions.
+2. Its main behavior has been tried with fictional sample data.
+3. Tests pass locally and in GitHub Actions.
+4. Important invalid-input and edge cases are covered.
+5. The code is readable and the output is understandable.
+6. No passwords, API keys, personal records, or other private data are committed.
 
-## Updating progress
+## Next milestones
 
-Use the GitHub Project board to move cards between **Todo**, **In Progress**, and **Done**. Keep the board status consistent with the evidence recorded here. These are learning projects; describe them honestly as practice work rather than professional work experience.
+- [ ] Improve validation and error handling across the six projects.
+- [ ] Add useful examples and expected output to each README.
+- [ ] Publish and verify the portfolio website with GitHub Pages.
+- [ ] Build one deeper project with a clear user problem and measurable features.
+- [ ] Keep board statuses aligned with verified work.
+
+## Progress integrity
+
+These are learning projects, not paid employment or professional production systems. Describe skills and project outcomes accurately. Update this tracker when work is actually completed, not merely planned.
