@@ -8,7 +8,7 @@ Building practical foundations through small, documented projects, careful testi
 
 [![Python checks](https://github.com/Azhan-Awan/Azhan-Awan/actions/workflows/python-checks.yml/badge.svg)](https://github.com/Azhan-Awan/Azhan-Awan/actions/workflows/python-checks.yml)
 [![Profile](https://img.shields.io/badge/GitHub-Azhan--Awan-181717?logo=github)](https://github.com/Azhan-Awan)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2563eb)](https://azhan-awan.github.io/Azhan-Awan/)
+[![Portfolio source](https://img.shields.io/badge/Portfolio-Source-2563eb)](./index.html)
 
 </div>
 
@@ -35,7 +35,7 @@ My GitHub is a learning portfolio: projects are documented as practice work, and
 | [Python Basics](./Python-Basics/) | Functions, lists, loops, and simple calculations | Python |
 | [Network Learning Lab](./Network-Learning-Lab/) | Reference notes for common networking terminology | Python, networking concepts |
 
-**More detail:** [Project tracker](./PROJECT-TRACKER.md) · [Portfolio website](https://azhan-awan.github.io/Azhan-Awan/)
+**More detail:** [Project tracker](./PROJECT-TRACKER.md) · [Portfolio website source](./index.html)
 
 ## Skills I am developing
 
@@ -71,7 +71,7 @@ The workflow compiles each project folder and runs its `unittest` tests on pushe
 ## Connect
 
 - GitHub: [@Azhan-Awan](https://github.com/Azhan-Awan)
-- Portfolio: [azhan-awan.github.io/Azhan-Awan](https://azhan-awan.github.io/Azhan-Awan/)
+- Portfolio source: [index.html](./index.html) (GitHub Pages deployment is not yet verified)
 
 ---
 
