@@ -1,62 +1,43 @@
-Hi, I'm Azhan Awan 👋
+# Hi, I'm Azhan Awan
 
-Aspiring Computer Science Professional
+**Computer Science enthusiast | Technology learner | Aspiring developer**
 
-I'm passionate about technology, cybersecurity, networking, and data management.
+I’m building my foundation in computer science through hands-on learning and small, practical projects. My interests include cybersecurity fundamentals, computer networks, data management, and software development.
 
-I enjoy exploring new technologies, learning technical concepts, and developing practical skills.
+## About
 
----
+- 🎓 Pre-Engineering student exploring Computer Science
+- 🔐 Learning cybersecurity concepts with a defensive, responsible focus
+- 🌐 Exploring computer networking and network fundamentals
+- 📊 Interested in organizing, processing, and understanding data
+- 🛠️ Practising Git, GitHub, and Microsoft Office
 
-About Me
+## Skills & Learning
 
-🎓 Pre-Engineering Student
-💻 Interested in Computer Science
-🔐 Exploring Cybersecurity
-🌐 Interested in Network Analysis
-📊 Interested in Data Management
-🚀 Continuously learning and improving
+| Area | Focus |
+| --- | --- |
+| Computing | Computer fundamentals, operating systems |
+| Networking | Network concepts and analysis fundamentals |
+| Cybersecurity | Security awareness and defensive fundamentals |
+| Data | Data organization and management |
+| Productivity | Microsoft Word, Excel, and PowerPoint |
+| Developer tools | Git and GitHub fundamentals |
 
-Skills & Interests
+## Projects
 
-Cybersecurity Fundamentals
-Network Analysis
-Data Management
-Microsoft Office
-Computer Fundamentals
+I’m building practical projects as I learn. This section will highlight completed work with clear documentation, setup instructions, and examples.
 
-Currently Working On
+## Current Focus
 
-Strengthening Computer Science fundamentals
-Exploring technology and cybersecurity
-Learning Git and GitHub
-Building practical technical knowledge
+- Strengthening programming and problem-solving fundamentals
+- Learning Git workflows and writing clear project documentation
+- Building beginner-friendly projects in computer science
+- Developing a responsible approach to cybersecurity
 
-My Goals
+## Connect
 
-To develop strong technical skills, work on meaningful projects, and grow as a technology professional.
-
----
-
-Connect With Me
-
-GitHub: [@Azhan-Awan](https://github.com/Azhan-Awan)
+- **GitHub:** [@Azhan-Awan](https://github.com/Azhan-Awan)
 
 ---
 
-⭐ Thanks for visiting my profile!
-
-<!--
-**Azhan-Awan/Azhan-Awan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Learning consistently. Building practically. Improving one project at a time.*
