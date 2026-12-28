@@ -33,6 +33,8 @@ These are learning projects with example code and documentation:
 - [Network Learning Lab](./Network-Learning-Lab/) — reference notes for networking fundamentals.
 - [Data Management Toolkit](./Data-Management-Toolkit/) — a small CSV data-handling example.
 - [Student Records Analyzer](./Student-Records-Analyzer/) — a Python CSV project with input validation, summary calculations, and unit tests.
+- [CSV Data Quality Checker](./CSV-Data-Quality-Checker/) — checks CSV files for missing values, duplicate IDs, and basic email-format issues.
+- [IT Helpdesk Ticket Tracker](./IT-Helpdesk-Ticket-Tracker/) — a CSV-backed command-line tool for creating, listing, and closing support tickets.
 
 ## Current Focus
 
