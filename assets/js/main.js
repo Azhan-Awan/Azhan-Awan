@@ -177,4 +177,48 @@
       if (event.target === dialog && typeof dialog.close === "function") dialog.close();
     });
   }
+
+  // Robust delegated handler for project cards (also supports browsers without native dialog APIs).
+  document.addEventListener("click", function (event) {
+    const trigger = event.target.closest && event.target.closest("[data-project]");
+    if (trigger) {
+      const key = trigger.getAttribute("data-project");
+      const details = projectData[key];
+      const panel = document.querySelector("[data-project-dialog]");
+      if (!details || !panel) return;
+      panel.querySelector("[data-dialog-title]").textContent = details.title;
+      panel.querySelector("[data-dialog-description]").textContent = details.description;
+      const list = panel.querySelector("[data-dialog-features]");
+      list.replaceChildren();
+      details.features.forEach(function (feature) {
+        const item = document.createElement("li");
+        item.textContent = feature;
+        list.appendChild(item);
+      });
+      panel.querySelector("[data-dialog-run]").textContent = details.run;
+      panel.querySelector("[data-dialog-test]").textContent = details.test;
+      panel.querySelector("[data-dialog-learning]").textContent = details.learning;
+      panel.querySelector("[data-dialog-source]").href =
+        "https://github.com/Azhan-Awan/Azhan-Awan/tree/main/" + encodeURIComponent(key);
+      try {
+        if (typeof panel.showModal === "function") panel.showModal();
+        else panel.setAttribute("open", "");
+      } catch (error) {
+        panel.setAttribute("open", "");
+      }
+      return;
+    }
+    const close = event.target.closest && event.target.closest("[data-dialog-close]");
+    if (close) {
+      const panel = document.querySelector("[data-project-dialog]");
+      if (panel && typeof panel.close === "function" && panel.open) panel.close();
+      else if (panel) panel.removeAttribute("open");
+    }
+  });
+  const projectPanel = document.querySelector("[data-project-dialog]");
+  if (projectPanel) {
+    projectPanel.addEventListener("click", function (event) {
+      if (event.target === projectPanel && typeof projectPanel.close === "function") projectPanel.close();
+    });
+  }
 })();
