@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
 :root{color-scheme:dark;--bg:#080d16;--bg-2:#0c1421;--panel:#101b2c;--panel-2:#142237;--line:rgba(165,190,224,.14);--text:#edf4ff;--muted:#9aaac1;--cyan:#79eadf;--blue:#9bbcff;--violet:#b6a4ff;--gold:#f1d18b;--max:1160px;--radius:22px;--mono:"DM Mono",monospace;--sans:"Manrope",system-ui,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:92px}
