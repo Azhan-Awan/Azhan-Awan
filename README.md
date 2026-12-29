@@ -1,84 +1,120 @@
-<div align="center">
+# Azhan Awan — Developer Portfolio
 
-# Azhan Awan
+A personal developer portfolio and collection of beginner-to-intermediate practice projects focused on Python, data handling, and networking fundamentals.
 
-### Computer Science Learner · Python · Data Handling · Networking Fundamentals
+<p align="left">
+  <a href="https://azhan-awan.github.io/Azhan-Awan/"><strong>View Live Portfolio →</strong></a> ·
+  <a href="https://github.com/Azhan-Awan">GitHub Profile</a>
+</p>
 
-Building practical foundations through small, documented projects, careful testing, and consistent learning.
+[![Python project checks](https://github.com/Azhan-Awan/Azhan-Awan/actions/workflows/python-checks.yml/badge.svg)](https://github.com/Azhan-Awan/Azhan-Awan/actions/workflows/python-checks.yml)
 
-[![Python checks](https://github.com/Azhan-Awan/Azhan-Awan/actions/workflows/python-checks.yml/badge.svg)](https://github.com/Azhan-Awan/Azhan-Awan/actions/workflows/python-checks.yml)
-[![Profile](https://img.shields.io/badge/GitHub-Azhan--Awan-181717?logo=github)](https://github.com/Azhan-Awan)
-[![Portfolio source](https://img.shields.io/badge/Portfolio-Source-2563eb)](./index.html)
+## Overview
 
-</div>
-
----
-
-## About
-
-I am a Pre-Engineering student developing my skills in computer science through hands-on practice. I am particularly interested in Python programming, data organization, computer networking, and responsible cybersecurity fundamentals.
-
-My GitHub is a learning portfolio: projects are documented as practice work, and I aim to improve them through testing, clear examples, and incremental changes.
-
-- **Currently learning:** Python fundamentals, testing, Git, and networking concepts
-- **Interested in:** Data workflows, IT support concepts, and defensive cybersecurity
-- **Working style:** Small projects, readable documentation, and honest progress tracking
+This repository brings together the source code for my portfolio website and six small, documented Python projects. The projects are learning exercises that demonstrate practical programming concepts such as CSV processing, validation, command-line interfaces, and unit testing.
 
 ## Featured projects
 
-| Project | What it demonstrates | Technologies |
+| Project | Description | Main technologies |
 | --- | --- | --- |
-| [Student Records Analyzer](./Student-Records-Analyzer/) | CSV input, validation, summary calculations, unit tests | Python, CSV, unittest |
-| [CSV Data Quality Checker](./CSV-Data-Quality-Checker/) | Detecting blank fields, duplicate IDs, and basic email-format issues | Python, CSV, unittest |
-| [IT Helpdesk Ticket Tracker](./IT-Helpdesk-Ticket-Tracker/) | Creating, listing, and closing sample support tickets | Python, CSV |
-| [Data Management Toolkit](./Data-Management-Toolkit/) | Reading and summarizing structured CSV records | Python, CSV |
-| [Python Basics](./Python-Basics/) | Functions, lists, loops, and simple calculations | Python |
-| [Network Learning Lab](./Network-Learning-Lab/) | Reference notes for common networking terminology | Python, networking concepts |
+| [Student Records Analyzer](./Student-Records-Analyzer/) | Reads fictional student records, validates marks, and calculates a summary. | Python, CSV, unittest |
+| [CSV Data Quality Checker](./CSV-Data-Quality-Checker/) | Finds missing values, duplicate IDs, and basic email-format issues in CSV files. | Python, CSV, unittest |
+| [IT Helpdesk Ticket Tracker](./IT-Helpdesk-Ticket-Tracker/) | Adds, lists, and closes sample support tickets stored in a CSV file. | Python, argparse, CSV |
+| [Data Management Toolkit](./Data-Management-Toolkit/) | Creates, reads, validates, and summarizes sample structured records. | Python, CSV |
+| [Python Basics](./Python-Basics/) | Demonstrates variables, conditions, loops, functions, lists, and dictionaries. | Python, unittest |
+| [Network Learning Lab](./Network-Learning-Lab/) | Presents beginner-friendly notes about IP addressing, DNS, routers, switches, and HTTPS. | Python |
 
-**More detail:** [Project tracker](./PROJECT-TRACKER.md) · [Portfolio website source](./index.html)
+## Portfolio website
 
-## Skills I am developing
+The live website is published with GitHub Pages:
 
-| Area | Current focus |
-| --- | --- |
-| Python | Functions, lists, file handling, CSV, basic validation |
-| Testing | Python standard-library `unittest`, test cases, repeatable checks |
-| Data handling | CSV reading/writing, structured records, data-quality checks |
-| Networking | IP addressing, DNS, routers, switches, HTTPS concepts |
-| Cybersecurity | Security awareness and defensive fundamentals |
-| Tools | Git, GitHub, GitHub Actions, Microsoft Office |
+**Live demo:** https://azhan-awan.github.io/Azhan-Awan/
 
-> Skill levels are intentionally not presented as expert claims. The repositories show the current practice and evidence.
+The portfolio frontend uses:
+- **HTML5** for semantic page structure
+- **CSS3** for responsive layouts, visual styling, and motion effects
+- **JavaScript** for interactive project details and navigation
 
-## Quality and workflow
+The website is a static frontend. The Python projects are separate command-line learning exercises; Python is not required to host the portfolio on GitHub Pages.
 
-- Automated checks are configured with [GitHub Actions](./.github/workflows/python-checks.yml).
-- Unit tests are included in the learning projects where implemented.
-- Project instructions and progress are tracked in [PROJECT-TRACKER.md](./PROJECT-TRACKER.md).
-- Contribution expectations are in [CONTRIBUTING.md](./CONTRIBUTING.md), with community standards in [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md).
-- Security reporting guidance is in [SECURITY.md](./SECURITY.md).
-- The [project quality checklist](./docs/PROJECT-QUALITY.md) and [learning roadmap](./docs/LEARNING-ROADMAP.md) define the next improvement steps.
-- A root [.gitignore](./.gitignore) excludes common Python caches, local environments, and local secret files.
+## Tech stack
 
-The workflow compiles each project folder and runs its `unittest` tests on pushes and pull requests. Check the live [Actions results](https://github.com/Azhan-Awan/Azhan-Awan/actions) for the latest pass/fail status.
+- **Languages:** Python, HTML, CSS, JavaScript
+- **Python standard library:** csv, pathlib, argparse, unittest
+- **Data formats:** CSV and Markdown
+- **Tools:** Git, GitHub, GitHub Pages, GitHub Actions
+- **Testing:** Python `unittest` in projects where tests are included
 
-## Current priorities
+No third-party Python packages are required by the documented project examples.
 
-1. Run every project locally and verify its documented behavior.
-2. Improve input validation and edge-case handling.
-3. Add clear sample inputs and outputs to project documentation.
-4. Keep the portfolio website synchronized with the repository.
-5. Build and document one more substantial project from a real, well-defined problem.
+## Quick start
 
-## Connect
+### 1. Clone the repository
 
-- GitHub: [@Azhan-Awan](https://github.com/Azhan-Awan)
-- Portfolio source: [index.html](./index.html) (GitHub Pages deployment is not yet verified)
+```bash
+git clone https://github.com/Azhan-Awan/Azhan-Awan.git
+cd Azhan-Awan
+```
 
----
+### 2. Run the portfolio locally
 
-<div align="center">
+Use Python 3 to start a simple local static-file server from the repository root:
 
-*Learn deliberately. Build clearly. Improve continuously.*
+```bash
+python -m http.server 8000
+```
 
-</div>
+Open **http://localhost:8000** in your browser. Stop the server with `Ctrl+C`.
+
+You can also open `index.html` directly, but the local server more closely matches normal website hosting.
+
+### 3. Run a Python project
+
+Each project is in its own folder. For example:
+
+```bash
+cd Student-Records-Analyzer
+python main.py
+python -m unittest -v
+```
+
+See the individual project README for its exact command and available tests.
+
+## Screenshots
+
+Screenshots can be added to `docs/screenshots/` in this repository. Use descriptive filenames, then embed them in this README with Markdown, for example:
+
+```markdown
+![Portfolio homepage](docs/screenshots/portfolio-homepage.png)
+```
+
+No screenshot is included yet; add a real capture of the running website or project before enabling the image reference.
+
+## Repository structure
+
+```text
+.
+├── index.html
+├── assets/
+│   ├── css/
+│   └── js/
+├── Student-Records-Analyzer/
+├── CSV-Data-Quality-Checker/
+├── IT-Helpdesk-Ticket-Tracker/
+├── Data-Management-Toolkit/
+├── Python-Basics/
+├── Network-Learning-Lab/
+└── README.md
+```
+
+## Notes
+
+- The Python projects use fictional/sample data for demonstration. Do not add private or sensitive information.
+- These are educational projects, not production student-record, data-governance, or IT-service systems.
+- Networking material is for learning. Test only on systems and networks you own or are explicitly authorized to use.
+- Check [GitHub Actions](https://github.com/Azhan-Awan/Azhan-Awan/actions) for current automated test and deployment results.
+
+## Contact
+
+- **GitHub:** [@Azhan-Awan](https://github.com/Azhan-Awan)
+- **Portfolio:** https://azhan-awan.github.io/Azhan-Awan/
