@@ -3,132 +3,267 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070a12">
-  <meta name="description" content="Azhan Awan's learning portfolio — Python projects, data handling, networking fundamentals, and responsible cybersecurity learning.">
-  <meta property="og:title" content="Azhan Awan — Developer Portfolio">
-  <meta property="og:description" content="Learning by building. Improving with purpose. Explore practical projects in Python, data handling, and networking.">
+  <meta name="theme-color" content="#080d16">
+  <meta name="description" content="Azhan Awan's portfolio: Python learning projects, front-end web development, data management, Microsoft Office, and IT fundamentals.">
   <meta property="og:type" content="website">
-  <title>Azhan Awan — Developer Portfolio</title>
+  <meta property="og:title" content="Azhan Awan | Developer & Digital Support Portfolio">
+  <meta property="og:description" content="Practical projects across Python, web fundamentals, data organisation, and Microsoft Office.">
+  <meta property="og:url" content="https://azhan-awan.github.io/Azhan-Awan/">
+  <title>Azhan Awan | Developer & Digital Support Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/css/style.css?v=20261229-2">
-  <script src="./assets/js/main.js?v=20261229-2" defer></script>
+  <link rel="stylesheet" href="./assets/css/style.css?v=20261229-redesign">
+  <script src="./assets/js/main.js?v=20261229-redesign" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
-  <div class="container nav-wrap">
-    <a class="brand" href="#top"><span class="brand-mark">A.</span>AZHAN AWAN</a>
-    <nav class="nav-links" data-nav aria-label="Main navigation">
-      <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a>
+  <div class="container nav-shell">
+    <a class="brand" href="#top" aria-label="Azhan Awan home">
+      <span class="brand-mark">A<span>.</span></span>
+      <span class="brand-name">AZHAN<span>AWAN</span></span>
+    </a>
+    <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" id="primary-nav" data-nav aria-label="Primary navigation">
+      <a href="#work">Work</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#technology">Technology</a>
+      <a href="#about">About</a>
+      <a class="nav-contact" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
     </nav>
-    <div class="nav-actions">
-      <a class="button ghost" href="https://github.com/Azhan-Awan" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-      <button class="menu-toggle" type="button" data-menu-toggle aria-label="Open navigation" aria-expanded="false">☰</button>
-    </div>
   </div>
 </header>
+
 <main id="main">
-  <section class="container hero" id="top">
-    <canvas id="particles" aria-hidden="true"></canvas>
-    <div class="hero-copy">
-      <div class="eyebrow reveal">Computer Science · Learning Portfolio</div>
-      <h1 class="reveal">Curious mind.<br><span class="gradient">Practical builder.</span></h1>
-      <p class="hero-lead reveal">I'm <strong>Azhan Awan</strong>, a Pre-Engineering student exploring Computer Science through practical Python exercises, data-handling projects, networking fundamentals, and responsible cybersecurity learning.</p>
-      <div class="hero-cta reveal">
-        <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
-        <a class="button ghost" href="https://github.com/Azhan-Awan" target="_blank" rel="noopener noreferrer">View GitHub profile ↗</a>
+  <section class="hero section-wrap" id="top">
+    <div class="hero-grid container">
+      <canvas class="hero-particles" id="hero-particles" aria-hidden="true"></canvas>
+      <div class="hero-copy">
+        <div class="eyebrow reveal"><span class="eyebrow-line"></span> DEVELOPER & DIGITAL SUPPORT PORTFOLIO</div>
+        <h1 class="reveal">Code with purpose.<br><span class="gradient-text">Organise with precision.</span></h1>
+        <p class="hero-lead reveal">I'm <strong>Azhan Awan</strong> — a computer science learner building practical skills across Python, front-end web development, data management, Microsoft Office, and IT fundamentals.</p>
+        <p class="hero-detail reveal">I enjoy turning information into clear, useful work: from structured spreadsheets and well-formatted documents to small programs and responsive web experiences.</p>
+        <div class="hero-actions reveal">
+          <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+          <a class="button button-secondary" href="#capabilities">What I can help with</a>
+        </div>
+        <div class="status-line reveal"><span class="status-dot" aria-hidden="true"></span> Open to suitable entry-level projects and learning opportunities</div>
       </div>
-      <div class="availability reveal"><span class="pulse" aria-hidden="true"></span> Learning, building and documenting projects</div>
+
+      <div class="hero-visual reveal" aria-label="Decorative code and technology illustration">
+        <div class="visual-glow"></div>
+        <div class="visual-orbit orbit-a"></div>
+        <div class="visual-orbit orbit-b"></div>
+        <div class="visual-chip chip-python"><span class="chip-symbol">Py</span><span>PYTHON</span></div>
+        <div class="visual-chip chip-web"><span class="chip-symbol">{"</>"}</span><span>WEB</span></div>
+        <div class="visual-chip chip-office"><span class="chip-symbol">▦</span><span>OFFICE</span></div>
+        <div class="terminal-card">
+          <div class="terminal-top">
+            <div class="terminal-lights"><i></i><i></i><i></i></div>
+            <span>azhan / portfolio</span>
+            <span class="terminal-lock">●</span>
+          </div>
+          <div class="terminal-body">
+            <p class="terminal-muted"># a practical approach</p>
+            <p><span class="code-purple">class</span> <span class="code-cyan">Developer</span>:</p>
+            <p class="indent"><span class="code-purple">def</span> <span class="code-yellow">build</span>(self):</p>
+            <p class="indent2">skills = [</p>
+            <p class="indent3"><span class="code-green">"Python"</span>, <span class="code-green">"Web"</span>,</p>
+            <p class="indent3"><span class="code-green">"Data"</span>, <span class="code-green">"Office"</span></p>
+            <p class="indent2">]</p>
+            <p class="indent2"><span class="code-purple">return</span> <span class="code-green">"Keep improving."</span></p>
+            <div class="terminal-bottom"><span><b></b> READY TO LEARN</span><span>01 / 07</span></div>
+          </div>
+        </div>
+        <div class="visual-caption"><span class="caption-mark">✳</span> LEARN · BUILD · IMPROVE</div>
+      </div>
     </div>
-    <div class="hero-art" aria-label="Abstract animated developer portfolio artwork">
-      <div class="orbit"><span class="orbit-dot"></span></div>
-      <div class="core-card">
-        <div class="core-top"><span>PERSONAL PORTFOLIO</span><span class="mono">01 / 26</span></div>
-        <div class="core-symbol">&lt;/&gt;</div>
-        <div><div class="core-title">Build. Learn. Iterate.</div><div class="core-caption">PYTHON · DATA · NETWORKING</div></div>
-      </div>
-      <div class="floating-tag tag-one">01 — PYTHON</div>
-      <div class="floating-tag tag-two">02 — DATA</div>
-      <div class="floating-tag tag-three">03 — NETWORKS</div>
+    <div class="hero-bottom container">
+      <div class="hero-stat"><strong>06</strong><span>Python learning projects</span></div>
+      <div class="hero-stat"><strong>03</strong><span>Core web technologies</span></div>
+      <div class="hero-stat"><strong>04</strong><span>Office & data focus areas</span></div>
+      <div class="hero-stat stat-note"><span>Independent learning, practical examples, and clear documentation.</span></div>
     </div>
   </section>
 
-  <section class="section" id="projects">
+  <section class="intro-strip">
+    <div class="container intro-strip-inner">
+      <span class="intro-label">MY FOCUS</span>
+      <p>Practical digital skills for <strong>clearer data</strong>, <strong>better documents</strong>, and <strong>useful software.</strong></p>
+      <span class="intro-index">01 — 04</span>
+    </div>
+  </section>
+
+  <section class="section container" id="capabilities">
+    <div class="section-heading reveal">
+      <div><span class="section-kicker">01 / CAPABILITIES</span><h2>Useful skills.<br><span class="heading-soft">Thoughtful execution.</span></h2></div>
+      <p class="section-summary">A practical mix of digital, data, and administrative skills that I am developing through structured learning and hands-on exercises.</p>
+    </div>
+    <div class="capability-grid">
+      <article class="capability-card reveal">
+        <div class="capability-top"><span class="capability-icon icon-code">⌘</span><span class="card-index">01</span></div>
+        <h3>Web & Programming</h3>
+        <p>Building a foundation in programming logic and responsive websites, with Python exercises and a live HTML, CSS, and JavaScript portfolio.</p>
+        <div class="tag-row"><span>Python</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      </article>
+      <article class="capability-card reveal">
+        <div class="capability-top"><span class="capability-icon icon-data">▤</span><span class="card-index">02</span></div>
+        <h3>Data Management</h3>
+        <p>Organising records, entering information carefully, working with CSV data, and checking entries for missing or inconsistent values.</p>
+        <div class="tag-row"><span>Excel</span><span>CSV</span><span>Data quality</span></div>
+      </article>
+      <article class="capability-card reveal">
+        <div class="capability-top"><span class="capability-icon icon-doc">▧</span><span class="card-index">03</span></div>
+        <h3>Microsoft Office</h3>
+        <p>Everyday office productivity tasks, including spreadsheet organisation, document formatting, and clear presentation preparation.</p>
+        <div class="tag-row"><span>Excel</span><span>Word</span><span>PowerPoint</span></div>
+      </article>
+      <article class="capability-card reveal">
+        <div class="capability-top"><span class="capability-icon icon-network">⌁</span><span class="card-index">04</span></div>
+        <h3>IT & Networking Fundamentals</h3>
+        <p>Learning core networking concepts such as IP addressing, DNS, routers, switches, HTTPS, and structured troubleshooting.</p>
+        <div class="tag-row"><span>Networking</span><span>IT support</span><span>Security awareness</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section section-work" id="work">
     <div class="container">
-      <div class="section-head reveal">
-        <div><div class="kicker">01 / Selected work</div><h2>Projects with a purpose.</h2></div>
-        <p class="section-intro">Practical learning projects focused on clear problem-solving, structured data, and foundational technical skills.</p>
+      <div class="section-heading reveal">
+        <div><span class="section-kicker">02 / SELECTED WORK</span><h2>Projects & <span class="heading-soft">practice.</span></h2></div>
+        <p class="section-summary">Explore the work behind my current learning. Each card opens an overview, key features, the local run command, and its source location.</p>
+      </div>
+      <div class="project-toolbar reveal">
+        <span class="project-count"><b>07</b> SHOWCASES</span>
+        <span class="project-hint">Select any project to explore details <span aria-hidden="true">↓</span></span>
       </div>
       <div class="project-grid">
-        <article class="project-card reveal"><div class="project-top"><span class="project-icon">▤</span><span>PROJECT / 01</span></div><h3>Student Records Analyzer</h3><p>Works with sample CSV student records, validates fields and marks, and produces summary calculations.</p><div class="chips"><span class="chip">Python</span><span class="chip">CSV</span><span class="chip">unittest</span></div><button class="project-link project-detail-trigger" type="button" data-project="Student-Records-Analyzer" aria-haspopup="dialog">Explore project <span aria-hidden="true">↗</span></button></article>
-        <article class="project-card reveal"><div class="project-top"><span class="project-icon">⌕</span><span>PROJECT / 02</span></div><h3>CSV Data Quality Checker</h3><p>Checks sample CSV files for missing values, duplicate IDs, missing columns, and basic email-format issues.</p><div class="chips"><span class="chip">Python</span><span class="chip">Validation</span><span class="chip">Testing</span></div><button class="project-link project-detail-trigger" type="button" data-project="CSV-Data-Quality-Checker" aria-haspopup="dialog">Explore project <span aria-hidden="true">↗</span></button></article>
-        <article class="project-card reveal"><div class="project-top"><span class="project-icon">▣</span><span>PROJECT / 03</span></div><h3>IT Helpdesk Ticket Tracker</h3><p>A command-line practice tool for creating, listing, and closing sample IT support tickets stored in CSV.</p><div class="chips"><span class="chip">Python</span><span class="chip">CLI</span><span class="chip">CSV</span></div><button class="project-link project-detail-trigger" type="button" data-project="IT-Helpdesk-Ticket-Tracker" aria-haspopup="dialog">Explore project <span aria-hidden="true">↗</span></button></article>
-        <article class="project-card reveal"><div class="project-top"><span class="project-icon">▦</span><span>PROJECT / 04</span></div><h3>Data Management Toolkit</h3><p>Practises creating and reading structured sample records, with basic checks for required fields.</p><div class="chips"><span class="chip">Python</span><span class="chip">Data handling</span></div><button class="project-link project-detail-trigger" type="button" data-project="Data-Management-Toolkit" aria-haspopup="dialog">Explore project <span aria-hidden="true">↗</span></button></article>
-        <article class="project-card reveal"><div class="project-top"><span class="project-icon">⌘</span><span>PROJECT / 05</span></div><h3>Python Basics</h3><p>Short examples for functions, lists, loops, and simple calculations, supported by beginner unit tests.</p><div class="chips"><span class="chip">Python</span><span class="chip">Fundamentals</span></div><button class="project-link project-detail-trigger" type="button" data-project="Python-Basics" aria-haspopup="dialog">Explore project <span aria-hidden="true">↗</span></button></article>
-        <article class="project-card reveal"><div class="project-top"><span class="project-icon">⌁</span><span>PROJECT / 06</span></div><h3>Network Learning Lab</h3><p>A compact learning reference for IP addressing, DNS, routers, switches, and HTTPS concepts.</p><div class="chips"><span class="chip">Networking</span><span class="chip">Fundamentals</span></div><button class="project-link project-detail-trigger" type="button" data-project="Network-Learning-Lab" aria-haspopup="dialog">Explore project <span aria-hidden="true">↗</span></button></article>
-        <article class="project-card reveal"><div class="project-top"><span class="project-icon">▤</span><span>PROJECT / 07</span></div><h3>Office Productivity & Data Management</h3><p>Practical office support covering spreadsheet organisation, document formatting, data entry, and presentation preparation.</p><div class="chips"><span class="chip">MS Excel</span><span class="chip">MS Word</span><span class="chip">PowerPoint</span><span class="chip">Data Management</span></div><button class="project-link project-detail-trigger" type="button" data-project="Office-Productivity" aria-haspopup="dialog">Explore project <span aria-hidden="true">↗</span></button></article>
+        <article class="project-card project-featured reveal">
+          <div class="project-visual visual-records"><div class="mini-window"><div class="mini-window-top"><i></i><i></i><i></i><span>records.csv</span></div><div class="mini-table"><span>NAME</span><span>SUBJECT</span><span>MARKS</span><b>Areeb</b><b>Math</b><b>84</b><b>Noor</b><b>Physics</b><b>92</b><b>Sara</b><b>English</b><b>88</b></div><div class="mini-result">AVERAGE <strong>88.0</strong></div></div></div>
+          <div class="project-content"><div class="project-meta"><span>PYTHON / DATA</span><span>PROJECT 01</span></div><h3>Student Records Analyzer</h3><p>Reads fictional student records, validates fields and marks, and calculates a clear class summary.</p><div class="tag-row"><span>Python</span><span>CSV</span><span>unittest</span></div><button class="project-link" type="button" data-project="Student-Records-Analyzer">Explore project <span aria-hidden="true">↗</span></button></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-quality"><div class="quality-stack"><div class="quality-line"><span>DATA CHECK</span><b>✓</b></div><div class="quality-line"><span>Missing values</span><b>01</b></div><div class="quality-line"><span>Duplicate IDs</span><b>01</b></div><div class="quality-line"><span>Format checks</span><b>✓</b></div><div class="quality-bar"><i></i></div></div></div>
+          <div class="project-content"><div class="project-meta"><span>PYTHON / VALIDATION</span><span>PROJECT 02</span></div><h3>CSV Data Quality Checker</h3><p>Finds blank required values, duplicate identifiers, and basic email-format issues in CSV files.</p><div class="tag-row"><span>Python</span><span>CSV</span><span>Testing</span></div><button class="project-link" type="button" data-project="CSV-Data-Quality-Checker">Explore project <span aria-hidden="true">↗</span></button></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-helpdesk"><div class="ticket-sheet"><div class="ticket-heading"><span>SUPPORT QUEUE</span><b>03</b></div><div class="ticket-row"><i></i><span>Network access</span><em>OPEN</em></div><div class="ticket-row"><i></i><span>Printer setup</span><em>OPEN</em></div><div class="ticket-row done"><i></i><span>Account query</span><em>CLOSED</em></div></div></div>
+          <div class="project-content"><div class="project-meta"><span>PYTHON / CLI</span><span>PROJECT 03</span></div><h3>IT Helpdesk Ticket Tracker</h3><p>A command-line exercise for adding, listing, and closing sample support tickets with CSV storage.</p><div class="tag-row"><span>Python</span><span>argparse</span><span>CSV</span></div><button class="project-link" type="button" data-project="IT-Helpdesk-Ticket-Tracker">Explore project <span aria-hidden="true">↗</span></button></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-toolkit"><div class="folder-art"><span>CSV</span><span>DATA</span><span>REPORT</span><div class="folder-base">▤</div></div></div>
+          <div class="project-content"><div class="project-meta"><span>PYTHON / ORGANISATION</span><span>PROJECT 04</span></div><h3>Data Management Toolkit</h3><p>Creates sample records, reads structured CSV data, validates required fields, and prints a summary.</p><div class="tag-row"><span>Python</span><span>CSV</span><span>pathlib</span></div><button class="project-link" type="button" data-project="Data-Management-Toolkit">Explore project <span aria-hidden="true">↗</span></button></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-python"><div class="python-orbit"><span>Py</span><i>01</i><i>02</i><i>03</i></div></div>
+          <div class="project-content"><div class="project-meta"><span>PYTHON / FOUNDATIONS</span><span>PROJECT 05</span></div><h3>Python Basics</h3><p>Short, documented examples covering variables, input, conditions, loops, functions, lists, and dictionaries.</p><div class="tag-row"><span>Python</span><span>Fundamentals</span><span>unittest</span></div><button class="project-link" type="button" data-project="Python-Basics">Explore project <span aria-hidden="true">↗</span></button></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-visual visual-network"><div class="network-art"><span class="node node-center">NET</span><span class="node node-1">IP</span><span class="node node-2">DNS</span><span class="node node-3">TLS</span><i></i><i></i><i></i></div></div>
+          <div class="project-content"><div class="project-meta"><span>IT / FUNDAMENTALS</span><span>PROJECT 06</span></div><h3>Network Learning Lab</h3><p>A reference for IP addressing, DNS, routers, switches, HTTPS, and responsible troubleshooting concepts.</p><div class="tag-row"><span>Networking</span><span>Python</span><span>IT basics</span></div><button class="project-link" type="button" data-project="Network-Learning-Lab">Explore project <span aria-hidden="true">↗</span></button></div>
+        </article>
+        <article class="project-card project-office reveal">
+          <div class="project-visual visual-office"><div class="office-apps"><span class="app-excel">X</span><span class="app-word">W</span><span class="app-power">P</span><div class="office-lines"><i></i><i></i><i></i><i></i></div></div></div>
+          <div class="project-content"><div class="project-meta"><span>OFFICE / DATA SUPPORT</span><span>SHOWCASE 07</span></div><h3>Office Productivity & Data Management</h3><p>Everyday productivity tasks across spreadsheets, document formatting, presentations, and organised records.</p><div class="tag-row"><span>Excel</span><span>Word</span><span>PowerPoint</span><span>Data entry</span></div><button class="project-link" type="button" data-project="Office-Productivity">Explore showcase <span aria-hidden="true">↗</span></button></div>
+        </article>
+      </div>
+      <p class="project-disclaimer reveal">These are learning projects and skill demonstrations. They are presented transparently and are not described as paid client work or production systems.</p>
+    </div>
+  </section>
+
+  <section class="section container" id="technology">
+    <div class="section-heading reveal">
+      <div><span class="section-kicker">03 / TECHNOLOGY</span><h2>My current toolkit & <span class="heading-soft">next steps.</span></h2></div>
+      <p class="section-summary">A clear distinction between tools used in current portfolio work and technologies I plan to explore next.</p>
+    </div>
+    <div class="technology-layout">
+      <div class="technology-panel reveal">
+        <div class="technology-panel-head"><div><span class="panel-kicker">IN USE / PRACTICE</span><h3>Current toolkit</h3></div><span class="panel-symbol">⌘</span></div>
+        <p class="panel-copy">Technologies represented in my website, project folders, and documented office-skills showcase.</p>
+        <div class="tech-group"><span class="tech-label">WEB DEVELOPMENT</span><div class="tech-list"><span class="tech-item tech-verified">HTML5</span><span class="tech-item tech-verified">CSS3</span><span class="tech-item tech-verified">JavaScript</span></div></div>
+        <div class="tech-group"><span class="tech-label">PROGRAMMING & DATA</span><div class="tech-list"><span class="tech-item tech-verified">Python</span><span class="tech-item tech-verified">CSV</span><span class="tech-item tech-verified">unittest</span><span class="tech-item tech-verified">argparse</span><span class="tech-item tech-verified">pathlib</span></div></div>
+        <div class="tech-group"><span class="tech-label">OFFICE & WORKFLOW</span><div class="tech-list"><span class="tech-item tech-office">Microsoft Excel</span><span class="tech-item tech-office">Microsoft Word</span><span class="tech-item tech-office">PowerPoint</span><span class="tech-item">Git & GitHub</span><span class="tech-item">GitHub Pages</span></div></div>
+        <div class="tech-legend"><span><i class="legend-dot dot-verified"></i> Project / portfolio work</span><span><i class="legend-dot dot-office"></i> Office skills showcase</span></div>
+      </div>
+      <div class="technology-panel roadmap-panel reveal">
+        <div class="technology-panel-head"><div><span class="panel-kicker">CONTINUOUS LEARNING</span><h3>Learning roadmap</h3></div><span class="panel-symbol symbol-roadmap">↗</span></div>
+        <p class="panel-copy">Additional languages and tools to explore as my computer science foundation grows. These are learning goals, not claims of professional proficiency.</p>
+        <div class="roadmap-list">
+          <div class="roadmap-item"><span class="roadmap-code">C</span><div><b>C / C++</b><small>Programming fundamentals</small></div><span class="roadmap-status">NEXT</span></div>
+          <div class="roadmap-item"><span class="roadmap-code">Ja</span><div><b>Java / C#</b><small>Object-oriented programming</small></div><span class="roadmap-status">PLAN</span></div>
+          <div class="roadmap-item"><span class="roadmap-code">TS</span><div><b>TypeScript / SQL</b><small>Web applications and databases</small></div><span class="roadmap-status">PLAN</span></div>
+          <div class="roadmap-item"><span class="roadmap-code">PHP</span><div><b>PHP / Bash</b><small>Server-side and scripting basics</small></div><span class="roadmap-status">PLAN</span></div>
+          <div class="roadmap-item"><span class="roadmap-code">Go</span><div><b>Go / Rust</b><small>Modern systems programming</small></div><span class="roadmap-status">LATER</span></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="skills">
+  <section class="section section-capabilities">
     <div class="container">
-      <div class="section-head reveal"><div><div class="kicker">02 / Skills</div><h2>Foundations in progress.</h2></div><p class="section-intro">A transparent snapshot of current learning areas — not a claim of professional-level experience.</p></div>
-      <div class="skills-layout">
-        <div class="skills-note reveal"><div class="kicker">Learning mindset</div><h3>Keep it practical.</h3><p>I focus on understanding the fundamentals, applying them in small projects, and improving through documentation and repeatable checks.</p><p class="mono">#AlwaysLearning</p></div>
-        <div class="skill-panel reveal"><div class="skill-groups">
-          <div class="skill-group"><h3>Programming & data</h3><div class="skill-list"><span class="skill-pill">Python fundamentals</span><span class="skill-pill">CSV handling</span><span class="skill-pill">Input validation</span><span class="skill-pill">Unit testing</span></div></div>
-          <div class="skill-group"><h3>Web foundations</h3><div class="skill-list"><span class="skill-pill">HTML</span><span class="skill-pill">CSS</span><span class="skill-pill">JavaScript</span></div></div>
-          <div class="skill-group"><h3>Systems & networking</h3><div class="skill-list"><span class="skill-pill">IP addressing</span><span class="skill-pill">DNS concepts</span><span class="skill-pill">HTTPS</span><span class="skill-pill">IT support basics</span></div></div>
-          <div class="skill-group"><h3>Office tools & awareness</h3><div class="skill-list"><span class="skill-pill">Microsoft Excel</span><span class="skill-pill">Microsoft Word</span><span class="skill-pill">PowerPoint</span><span class="skill-pill">Data entry & organisation</span><span class="skill-pill">Document formatting</span><span class="skill-pill">Git & GitHub</span><span class="skill-pill">Cybersecurity awareness</span></div></div>
-        </div></div>
+      <div class="section-heading reveal">
+        <div><span class="section-kicker">04 / WAYS I CAN CONTRIBUTE</span><h2>Practical support for <span class="heading-soft">everyday work.</span></h2></div>
+        <p class="section-summary">Entry-level areas where I can assist, follow instructions, and keep work organised and accurate.</p>
+      </div>
+      <div class="support-grid">
+        <div class="support-item reveal"><span>01</span><div><h3>Spreadsheet & data entry</h3><p>Entering, arranging, sorting, and checking records in structured worksheets.</p></div><b>↗</b></div>
+        <div class="support-item reveal"><span>02</span><div><h3>Document formatting</h3><p>Preparing readable Word documents, tables, headings, and consistent layouts.</p></div><b>↗</b></div>
+        <div class="support-item reveal"><span>03</span><div><h3>Research & information organisation</h3><p>Collecting requested information and arranging findings in a clear format.</p></div><b>↗</b></div>
+        <div class="support-item reveal"><span>04</span><div><h3>Presentation preparation</h3><p>Organising information into clear PowerPoint slides and structured sections.</p></div><b>↗</b></div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="about">
-    <div class="container">
-      <div class="section-head reveal"><div><div class="kicker">03 / About</div><h2>Learning out loud.</h2></div><p class="section-intro">A portfolio should show what has been built, what is being learned, and where the work can be explored.</p></div>
-      <div class="about-grid">
-        <div class="about-card reveal"><h3>My current direction</h3><p>I'm a Pre-Engineering student building a foundation in Computer Science. My current practice includes Python, data organization, networking concepts, and responsible cybersecurity fundamentals.</p></div>
-        <div class="about-card reveal"><h3>How I approach projects</h3><div class="principle"><span class="principle-num">01</span><p><strong>Build with evidence.</strong><br>Use sample inputs, clear outputs, and repeatable tests.</p></div><div class="principle"><span class="principle-num">02</span><p><strong>Document honestly.</strong><br>Explain what works, what is tested, and what can improve.</p></div></div>
+  <section class="section container" id="about">
+    <div class="about-layout">
+      <div class="about-copy reveal"><span class="section-kicker">05 / ABOUT ME</span><h2>Curious by nature.<br><span class="heading-soft">Careful with the details.</span></h2><p>I am a Pre-Engineering student building a foundation in Computer Science. My interests include programming, data organisation, networking fundamentals, and practical office productivity.</p><p>I value clear communication, structured work, willingness to learn, and being honest about what I have built and what I am still learning.</p><a class="text-link" href="https://github.com/Azhan-Awan" target="_blank" rel="noopener noreferrer">Explore my GitHub profile <span aria-hidden="true">↗</span></a></div>
+      <div class="process-card reveal">
+        <div class="process-head"><span>MY WORKING APPROACH</span><span>04 STEPS</span></div>
+        <div class="process-step"><span class="process-number">01</span><div><h3>Understand</h3><p>Clarify the task, expected format, and important details.</p></div></div>
+        <div class="process-step"><span class="process-number">02</span><div><h3>Organise</h3><p>Structure the information and keep files easy to follow.</p></div></div>
+        <div class="process-step"><span class="process-number">03</span><div><h3>Check</h3><p>Review entries, formatting, and outputs for common mistakes.</p></div></div>
+        <div class="process-step"><span class="process-number">04</span><div><h3>Deliver & improve</h3><p>Share the result clearly and learn from feedback.</p></div></div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="contact">
-    <div class="container">
-      <div class="contact-card reveal">
-        <div><div class="kicker">04 / Connect</div><h2>Let's connect through ideas and projects.</h2><p>For project discussions, feedback, or learning collaboration, find me on GitHub.</p></div>
-        <div class="contact-actions"><a class="button primary" href="https://github.com/Azhan-Awan" target="_blank" rel="noopener noreferrer">Visit GitHub profile ↗</a><a class="button ghost" href="https://github.com/Azhan-Awan/Azhan-Awan" target="_blank" rel="noopener noreferrer">Browse this repository ↗</a></div>
-      </div>
+  <section class="contact-section" id="contact">
+    <div class="container contact-card reveal">
+      <div class="contact-orb" aria-hidden="true"></div>
+      <div class="contact-content"><span class="section-kicker">06 / CONTACT</span><h2>Have a project or task<br>in mind?</h2><p>I'm interested in suitable entry-level opportunities, practical projects, and ways to keep learning through real tasks.</p></div>
+      <div class="contact-actions"><a class="button button-primary" href="https://github.com/Azhan-Awan" target="_blank" rel="noopener noreferrer">Connect on GitHub <span aria-hidden="true">↗</span></a><a class="contact-secondary" href="https://github.com/Azhan-Awan/Azhan-Awan" target="_blank" rel="noopener noreferrer">Browse portfolio source <span aria-hidden="true">↗</span></a></div>
     </div>
   </section>
-
-  <dialog class="project-dialog" data-project-dialog aria-labelledby="project-dialog-title">
-    <div class="dialog-inner">
-      <button class="dialog-close" type="button" data-dialog-close aria-label="Close project details">×</button>
-      <div class="kicker">PROJECT DETAILS</div>
-      <h2 id="project-dialog-title" data-dialog-title>Project title</h2>
-      <p class="dialog-description" data-dialog-description></p>
-      <h3>What it includes</h3>
-      <ul class="dialog-list" data-dialog-features></ul>
-      <div class="dialog-command-grid">
-        <div><span class="dialog-label">RUN</span><code data-dialog-run></code></div>
-        <div><span class="dialog-label">TEST / NOTES</span><code data-dialog-test></code></div>
-      </div>
-      <h3>Learning goals</h3>
-      <p class="dialog-learning" data-dialog-learning></p>
-      <div class="dialog-actions">
-        <button class="button primary" type="button" data-dialog-close>Back to portfolio</button>
-        <a class="button ghost" data-dialog-source href="#" target="_blank" rel="noopener noreferrer">Optional: view source on GitHub ↗</a>
-      </div>
-    </div>
-  </dialog>
-
 </main>
-<footer class="site-footer"><div class="container footer-row"><span>© <span data-year>2026</span> Azhan Awan · Built with HTML, CSS & JavaScript</span><div class="footer-links"><a href="https://github.com/Azhan-Awan" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://github.com/Azhan-Awan/Azhan-Awan" target="_blank" rel="noopener noreferrer">Source code</a></div></div></footer>
+
+<dialog class="project-dialog" data-project-dialog aria-labelledby="dialog-title">
+  <div class="dialog-shell">
+    <button class="dialog-close" type="button" data-dialog-close aria-label="Close project details">×</button>
+    <span class="section-kicker">PROJECT DETAILS</span>
+    <p class="dialog-type" data-dialog-type></p>
+    <h2 id="dialog-title" data-dialog-title></h2>
+    <p class="dialog-description" data-dialog-description></p>
+    <div class="dialog-columns">
+      <div><h3>What it includes</h3><ul data-dialog-features></ul></div>
+      <div><h3>Tools & technologies</h3><div class="dialog-tags" data-dialog-tags></div></div>
+    </div>
+    <div class="dialog-command-grid">
+      <div><span class="dialog-label">QUICK START</span><code data-dialog-run></code></div>
+      <div><span class="dialog-label">TEST / NOTES</span><code data-dialog-test></code></div>
+    </div>
+    <div class="dialog-learning"><h3>Learning outcome</h3><p data-dialog-learning></p></div>
+    <div class="dialog-actions"><button class="button button-secondary" type="button" data-dialog-close>Close details</button><a class="button button-primary" data-dialog-source href="#" target="_blank" rel="noopener noreferrer">Open source files ↗</a></div>
+  </div>
+</dialog>
+
+<noscript><div class="noscript-note">JavaScript is required for the interactive project details. The portfolio and project links remain available.</div></noscript>
+
+<footer class="site-footer">
+  <div class="container footer-top"><a class="brand footer-brand" href="#top"><span class="brand-mark">A<span>.</span></span><span class="brand-name">AZHAN<span>AWAN</span></span></a><p>Learning deliberately. Building practically. Improving continuously.</p><a class="back-top" href="#top">Back to top ↑</a></div>
+  <div class="container footer-bottom"><span>© <span data-year>2026</span> Azhan Awan. Portfolio and learning projects.</span><span>Built with HTML · CSS · JavaScript</span></div>
+</footer>
 </body>
 </html>
