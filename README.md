@@ -23,6 +23,7 @@ This repository brings together the source code for my portfolio website and six
 | [Data Management Toolkit](./Data-Management-Toolkit/) | Creates, reads, validates, and summarizes sample structured records. | Python, CSV |
 | [Python Basics](./Python-Basics/) | Demonstrates variables, conditions, loops, functions, lists, and dictionaries. | Python, unittest |
 | [Network Learning Lab](./Network-Learning-Lab/) | Presents beginner-friendly notes about IP addressing, DNS, routers, switches, and HTTPS. | Python |
+| [Office Productivity & Data Management](./Office-Productivity/) | Showcases everyday spreadsheet, document-formatting, presentation, and data-organisation tasks. | Microsoft Excel, Word, PowerPoint |
 
 ## Portfolio website
 
