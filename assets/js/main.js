@@ -135,6 +135,14 @@
       run: "python network_notes.py",
       test: "Conceptual reference project",
       learning: "Networking fundamentals and responsible troubleshooting. Practise only on systems and networks you own or are authorised to use."
+    },
+    "Office-Productivity": {
+      title: "Office Productivity & Data Management",
+      description: "A practical office-support skills showcase covering everyday spreadsheet, document, presentation, and data-organisation tasks.",
+      features: ["Microsoft Excel: data entry, clean worksheet layouts, sorting, filtering, and basic formulas", "Microsoft Word: document creation, headings, tables, page layout, and professional formatting", "PowerPoint: preparing clear, well-organised presentation slides", "Data management: organising records, maintaining consistent formats, and checking entries for completeness"],
+      run: "No installation required — use Microsoft Excel, Word, or PowerPoint for the relevant task.",
+      test: "Office-skills showcase; sample work screenshots can be added to the repository.",
+      learning: "Practical administrative support, accurate data entry, spreadsheet organisation, document formatting, and presentation preparation. This entry describes basic office tasks, not advanced Excel automation."
     }
   };
 
