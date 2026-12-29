@@ -66,3 +66,30 @@ button.project-detail-trigger:focus-visible {
   border-radius: 3px;
 }
 .project-dialog[open] { display: block; }
+
+/* Final project button reset: no browser-default gray button surface. */
+.project-card button.project-link.project-detail-trigger {
+  appearance: none;
+  -webkit-appearance: none;
+  background: none !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  outline-offset: 5px;
+  padding: 0 !important;
+  color: var(--cyan) !important;
+  cursor: pointer;
+  transition: color .2s ease, transform .2s ease;
+}
+.project-card button.project-link.project-detail-trigger:hover {
+  background: none !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  color: #9af5ee !important;
+  transform: translateX(2px);
+}
+.project-card button.project-link.project-detail-trigger:focus-visible {
+  outline: 2px solid var(--cyan);
+  border-radius: 3px;
+}
