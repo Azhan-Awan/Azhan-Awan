@@ -138,47 +138,7 @@
     }
   };
 
-  const dialog = document.querySelector("[data-project-dialog]");
-  if (dialog) {
-    const title = dialog.querySelector("[data-dialog-title]");
-    const description = dialog.querySelector("[data-dialog-description]");
-    const features = dialog.querySelector("[data-dialog-features]");
-    const run = dialog.querySelector("[data-dialog-run]");
-    const test = dialog.querySelector("[data-dialog-test]");
-    const learning = dialog.querySelector("[data-dialog-learning]");
-    const source = dialog.querySelector("[data-dialog-source]");
-    document.querySelectorAll("[data-project]").forEach(button => {
-      button.addEventListener("click", () => {
-        const slug = button.dataset.project;
-        const data = projectData[slug];
-        if (!data) return;
-        title.textContent = data.title;
-        description.textContent = data.description;
-        features.replaceChildren(...data.features.map(item => {
-          const li = document.createElement("li");
-          li.textContent = item;
-          return li;
-        }));
-        run.textContent = data.run;
-        test.textContent = data.test;
-        learning.textContent = data.learning;
-        source.href = "https://github.com/Azhan-Awan/Azhan-Awan/tree/main/" + encodeURIComponent(slug);
-        if (typeof dialog.showModal === "function") dialog.showModal();
-        else dialog.setAttribute("open", "");
-      });
-    });
-    dialog.querySelectorAll("[data-dialog-close]").forEach(button => {
-      button.addEventListener("click", () => {
-        if (typeof dialog.close === "function") dialog.close();
-        else dialog.removeAttribute("open");
-      });
-    });
-    dialog.addEventListener("click", event => {
-      if (event.target === dialog && typeof dialog.close === "function") dialog.close();
-    });
-  }
-
-  // Robust delegated handler for project cards (also supports browsers without native dialog APIs).
+  // Single delegated project handler: one click, one popup update.
   document.addEventListener("click", function (event) {
     const trigger = event.target.closest && event.target.closest("[data-project]");
     if (trigger) {
